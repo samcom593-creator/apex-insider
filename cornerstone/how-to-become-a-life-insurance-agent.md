@@ -31,7 +31,7 @@ If you can write in Texas, Florida, California, or New York, you're already in t
 You don't contract with carriers directly — you contract with an FMO (Field Marketing Organization) that holds appointments with many carriers.
 
 **Pick an FMO that:**
-- Pays you 80%+ commission
+- Puts your commission level in writing
 - Doesn't charge upfront fees
 - Has actual lead sources, not just "make your own"
 - Lets you keep your book if you leave
@@ -63,6 +63,6 @@ Term life is harder to close but bigger ticket.
 
 ## Want to do it on Sam's team?
 
-APEX is the FMO + team Sam runs. We pay 80%+ splits, train you free, give you real leads, and don't have setup fees. If you want to do this and want a team that actually answers calls, apply.
+APEX is the FMO + team Sam runs. We train you, help you get contracted, and never charge a fee to join. If you want to do this and want a team that actually answers calls, apply.
 
 Otherwise: pick a good FMO from your state. Get your license. Make your first sale. Email me what you did so I can celebrate it.
