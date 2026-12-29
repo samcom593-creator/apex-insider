@@ -6,7 +6,7 @@ updated: "2026-05-12"
 
 ## The setup
 
-I'm Sam James. I'm 20 years old. I run APEX Financial — a life-insurance agency that recruits and develops agents nationwide. As of writing, we've got 70+ contracted agents and we're hitting $16-17K/day in team production. Personally, I'm clearing $30-40K a month.
+I'm Sam James. I'm 20 years old. I run APEX Financial — a life-insurance agency that recruits and develops agents nationwide. As of writing, we've got 70+ contracted agents.
 
 This wasn't an overnight thing. But it was *fast* — fast enough that people keep asking me how.
 
@@ -24,7 +24,7 @@ That bio out-converts everything else I've tried. Because it says nothing about 
 
 **1. Picking the offer first, the audience second.**
 
-Life insurance is a regulated, high-AOV product with recurring commissions for years. One licensed agent producing $5K/mo gives the agency $30K-50K in lifetime override. That math means I can spend real time (and a little money) on every recruit and still win.
+Life insurance is a regulated, high-AOV product with recurring commissions for years. That means I can spend real time (and a little money) on every recruit and still win.
 
 **2. Treating the funnel like software, not like sales.**
 
@@ -54,6 +54,6 @@ I don't have a moat. I don't have proprietary lead sources. What I have is *Sam 
 
 ## What's next
 
-APEX is building toward 1,000 agents and $1M+/mo personal. The playbook scales. The systems are documented. The team is forming.
+APEX is building toward 1,000 agents. The playbook scales. The systems are documented. The team is forming.
 
 If you want in — as an agent, a manager, or eventually as a partner — the door is open. **No fluff. No application fees. Just apply, talk, decide together.**

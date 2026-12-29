@@ -1,6 +1,6 @@
 ---
 title: "How to become a life insurance agent (no-BS guide for 2026)"
-teaser: "The exact 30-day path from zero to your first commission check. License, contracts, leads, and the parts no one talks about."
+teaser: "The path from zero to your first policy. License, contracts, leads, and the parts no one talks about."
 updated: "2026-05-12"
 ---
 
@@ -8,9 +8,9 @@ Every "how to become a life insurance agent" guide online is written by an agenc
 
 ## The fast facts
 
-- **Time to first commission: 4-8 weeks** (license study + license exam + carrier contracting + first sale).
+- **Time to first commission:** it varies (license study + license exam + carrier contracting + first sale).
 - **Upfront cost: $200-500** (state license fee + study course + fingerprinting). NOT $10K. Anyone telling you it costs more is selling you something.
-- **Income year 1: $30K-150K** depending on lead source and your weekly activity. Variance is huge.
+- **Income year 1:** it varies widely. Pay is commission only, and nothing is guaranteed.
 - **Best for**: 20-40 year olds with sales personality, hate corporate, want commission income, OK with no base salary.
 
 ## Step 1 — Pick your state(s)

@@ -4,7 +4,7 @@ Auto-published every day at ~15:30 UTC. Pulls content from Sam's daily AI conten
 
 **Live URL:** https://samcom593-creator.github.io/apex-insider/
 
-**Purpose:** organic SEO + email capture → funnel to apex-financial.org/apply for agent recruiting.
+**Purpose:** organic SEO + email capture → funnel to galaxyfinancial.org/apply for agent recruiting.
 
 ## Architecture
 - `scripts/build_site.py` — pure-Python static site generator

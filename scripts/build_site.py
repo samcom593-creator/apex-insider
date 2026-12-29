@@ -14,9 +14,9 @@ DOCS.mkdir(exist_ok=True)
 BASE = "https://samcom593-creator.github.io/apex-insider"
 TITLE = "APEX Nation — Sam James / King of Sales"
 DESC = "Sam James — 20, recruited 70+ life-insurance agents, building APEX Financial. Daily AI + sales edge for people building their own thing."
-AUTHOR = "Sam James — @theprincejamez"
-APPLY = "https://apex-financial.org/apply"
-IG = "https://www.instagram.com/theprincejamez/"
+AUTHOR = "Sam James — @sell4daddy"
+APPLY = "https://galaxyfinancial.org/apply?ref=SJAMES01&amp;utm_source=apex-insider&amp;utm_medium=site"
+IG = "https://www.instagram.com/sell4daddy/"
 SINK = "https://formsubmit.co/ajax/sam.com593@gmail.com"
 
 
@@ -112,7 +112,6 @@ def page(title, desc, body, *, canonical):
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="{BASE}/og-image.svg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:creator" content="@theprincejamez">
 <link rel="alternate" type="application/rss+xml" title="APEX Nation" href="{BASE}/rss.xml">
 <style>{CSS}</style>
 </head><body>{NAV}{body}{FOOTER}</body></html>'''
@@ -136,15 +135,14 @@ def home(posts, corns):
         f'<a class="card" href="{c["slug"]}.html"><div class="date">Cornerstone</div><h3>{esc(c["title"])}</h3><p>{esc(c["teaser"])}</p></a>'
         for c in corns[:3]
     )
-    body = f'''<section class="hero"><div class="kicker">King of Sales · @theprincejamez</div>
+    body = f'''<section class="hero"><div class="kicker">King of Sales · @sell4daddy</div>
 <h1>I Make <span class="accent">Leaders</span>.</h1>
-<p class="sub">20 years old. 70+ agents recruited. $30–40K/mo personal. Building APEX Financial into the agency that owns the AI era of insurance — and showing the playbook in real time.</p>
+<p class="sub">20 years old. 70+ agents recruited. Building APEX Financial into the agency that owns the AI era of insurance — and showing the playbook in real time.</p>
 <div class="row"><a class="btn btn-primary" href="{APPLY}">Apply to APEX</a><a class="btn btn-ghost" href="{BASE}/course.html">King of Sales Course →</a></div></section>
 <div class="wrap">
 <div class="stats">
 <div class="stat"><div class="n">70+</div><div class="l">Agents recruited</div></div>
 <div class="stat"><div class="n">20</div><div class="l">Years old</div></div>
-<div class="stat"><div class="n">$30K+</div><div class="l">Monthly personal</div></div>
 <div class="stat"><div class="n">163</div><div class="l">APEX edge fns</div></div>
 </div>
 <h2 class="section">Cornerstone</h2>
@@ -229,7 +227,7 @@ def leads():
 <li>Our team vets each one — phone screen, license check, motivation check.</li>
 <li>The ones we can't onboard right now get offered to buyers like you.</li>
 <li>You pay <strong>$50 per warm lead</strong> · contact + vet notes + state + license status.</li>
-<li>If 1 of 50 closes, you've paid $2,500 for a producer who'll write $50K+ year 1.</li>
+<li>25 leads is the smallest order.</li>
 </ol>
 <div class="offer gold" id="waitlist"><div class="price">$50/lead · 25 lead minimum</div>
 <h3>Get on the buyer list</h3><p>We'll only sell to agencies that pass our vibe-check. Send your agency, team size, what states you write in.</p>
@@ -289,8 +287,8 @@ def mentor():
 
 def pdf():
     body = f'''<section class="hero"><div class="kicker">Free download</div>
-<h1>10 lines that made me <span class="accent">$30K last month</span>.</h1>
-<p class="sub">The exact DM openers, qualification questions, and close lines I used to recruit 70+ agents and write personal commissions every week. 8 pages. No fluff.</p>
+<h1>10 lines I use to <span class="accent">recruit agents</span>.</h1>
+<p class="sub">The exact DM openers, qualification questions, and close lines I used to recruit 70+ agents. 8 pages. No fluff.</p>
 <div class="row"><a class="btn btn-gold" href="#get">Get the PDF</a><a class="btn btn-ghost" href="{APPLY}">Or just apply to APEX →</a></div></section>
 <div class="wrap">
 <div class="offer gold" id="get"><div class="price">Free · Emailed in 60 seconds</div>
@@ -306,29 +304,29 @@ def pdf():
 <li><strong>Lines 8-9:</strong> The "first week win" template — day-7 message for a new agent</li>
 <li><strong>Line 10:</strong> The win-back I use for agents who go quiet at month 2</li>
 </ul></div>'''
-    return page("10 Lines That Made $30K — Sam James", "Free PDF: the DM, qualification, and close lines Sam used to recruit 70+ agents.", body, canonical=f"{BASE}/pdf.html")
+    return page("10 Recruiting Lines — Sam James", "Free PDF: the DM, qualification, and close lines Sam used to recruit 70+ agents.", body, canonical=f"{BASE}/pdf.html")
 
 
 def state_page(slug, name):
     body = f'''<section class="hero"><div class="kicker">How to start in {name}</div>
 <h1>Become a life insurance agent in <span class="accent">{name}</span>.</h1>
-<p class="sub">The 4-week path from zero to your first commission check in {name} — license, contracts, leads, and the parts no one tells you.</p>
+<p class="sub">The path from zero to your first policy in {name} — license, contracts, leads, and the parts no one tells you.</p>
 <div class="row"><a class="btn btn-gold" href="{APPLY}">Apply to APEX</a><a class="btn btn-ghost" href="{BASE}/how-to-become-a-life-insurance-agent.html">Full national guide →</a></div></section>
 <div class="wrap"><article>
-<h2>The {name} license in 30 days</h2>
-<p>The {name} Department of Insurance issues a Life & Health line that runs about 4-6 weeks from study to test to walking-around-with-your-license. Cost: typically $150-$250 all in (fingerprints + exam + license issuance). Anyone telling you you need to pay $5,000 to "join" their team is lying — you do not.</p>
+<h2>How the {name} license works</h2>
+<p>The {name} Department of Insurance issues a Life & Health line that takes study, a state exam and a background check. How long it takes depends on you and the state. Cost: typically $150-$250 all in (fingerprints + exam + license issuance). Anyone telling you you need to pay $5,000 to "join" their team is lying — you do not.</p>
 <h2>Why {name} is a good place to start</h2>
 <ul>
 <li><strong>Reciprocity:</strong> {name} reciprocates with most other states; adding states later is paperwork-only.</li>
 <li><strong>Carrier appetite:</strong> Most major carriers (Mutual of Omaha, AIG, Americo, AHL, Royal Neighbors) write in {name} aggressively.</li>
 <li><strong>Final-expense demand:</strong> Senior-market final-expense is strong in {name} — easiest entry-level product.</li>
 </ul>
-<h2>The 30-day path</h2>
+<h2>The path, step by step</h2>
 <ol>
-<li><strong>Week 1:</strong> Buy a study course. ExamFX, Kaplan, or A.D. Banker. 1-2 hours/day.</li>
-<li><strong>Week 2:</strong> Take the exam. Pass with 70-85%. Schedule your fingerprint appointment.</li>
-<li><strong>Week 3:</strong> Apply for the license. Most {name} agents get their number within 5-7 business days.</li>
-<li><strong>Week 4:</strong> Contract with carriers through your FMO. Make your first 20 dials. Close your first deal.</li>
+<li><strong>Step 1:</strong> Buy a study course. ExamFX, Kaplan, or A.D. Banker. 1-2 hours/day.</li>
+<li><strong>Step 2:</strong> Take the exam. Pass with 70-85%. Schedule your fingerprint appointment.</li>
+<li><strong>Step 3:</strong> Apply for the license and wait for your number.</li>
+<li><strong>Step 4:</strong> Contract with carriers through your FMO. Make your first 20 dials. Close your first deal.</li>
 </ol>
 <h2>What NOT to do</h2>
 <ul>
@@ -338,10 +336,10 @@ def state_page(slug, name):
 <li>Pick a state you don't live in as your first license. Pick {name}, then expand.</li>
 </ul>
 <h2>What APEX does for {name} agents</h2>
-<p>APEX is the FMO + team Sam runs. We pay 80%+ splits, train you free, give you carrier-vetted leads in {name}, and never charge upfront fees. Onboarding takes a week. If it's not a fit after 90 days, you keep your book and we part friends.</p>
+<p>APEX is the FMO + team Sam runs. We train you, help you get contracted, and never charge a fee to join. Onboarding takes a week. If it's not a fit after 90 days, you keep your book and we part friends.</p>
 <p><a class="btn btn-gold" href="{APPLY}">Apply to APEX from {name} →</a></p>
 </article></div>'''
-    return page(f"Become a Life Insurance Agent in {name} — APEX", f"4-week path to your {name} life insurance license + first commission. APEX recruits agents free.", body, canonical=f"{BASE}/states/{slug}.html")
+    return page(f"Become a Life Insurance Agent in {name} — APEX", f"The steps to your {name} life insurance license. APEX recruits agents free.", body, canonical=f"{BASE}/states/{slug}.html")
 
 
 def og_svg():
@@ -352,7 +350,7 @@ def og_svg():
 <text x="80" y="170" font-family="-apple-system,system-ui,sans-serif" font-size="32" font-weight="700" fill="#ffd84d" letter-spacing="4">APEX NATION</text>
 <text x="80" y="320" font-family="-apple-system,system-ui,sans-serif" font-size="100" font-weight="900" fill="#faf7ef" letter-spacing="-2">I Make</text>
 <text x="80" y="430" font-family="-apple-system,system-ui,sans-serif" font-size="100" font-weight="900" fill="#ffd84d" letter-spacing="-2">Leaders.</text>
-<text x="80" y="540" font-family="-apple-system,system-ui,sans-serif" font-size="22" fill="#faf7ef" opacity="0.7">Sam James · 20 · 70+ agents recruited · @theprincejamez</text>
+<text x="80" y="540" font-family="-apple-system,system-ui,sans-serif" font-size="22" fill="#faf7ef" opacity="0.7">Sam James · 20 · 70+ agents recruited · @sell4daddy</text>
 </svg>'''
 
 
